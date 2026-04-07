@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=45&pause=1000&color=844FBA&center=true&vCenter=true&width=500&lines=TERRAFORM;Infrastructure+as+Code" alt="Animated Terraform Logo" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=45&pause=1000&color=844FBA&center=true&vCenter=true&width=500&lines=TERRAFORM;IaC" alt="Animated Terraform Logo" />
 </div>
 
 # Modular GCP Infrastructure Demo
