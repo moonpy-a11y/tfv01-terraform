@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=45&pause=1000&color=844FBA&center=true&vCenter=true&width=500&lines=TERRAFORM;IaC" alt="Animated Terraform Logo" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=1311&size=51&pause=600&color=844FBA&center=true&vCenter=true&width=1000&lines=TERRAFORM;Infrastructure+as+Code+(IaC)" alt="Animated Terraform Logo" />
 </div>
 
 # Modular GCP Infrastructure Demo
@@ -62,6 +62,7 @@ Run these commands in sequence to manage the infrastructure:
 The infrastructure defined in this repo has the following dependency structure:
 
 <img src="./graph.png" width="600" alt="Terraform Resource Dependency Graph" />
-<img src="./graph.png" width="600" alt="Terraform Resource Dependency Graph" />
-EOF<img src="./graph.png" width="600" alt="Terraform Resource Dependency Graph" />
+
+
+
 
